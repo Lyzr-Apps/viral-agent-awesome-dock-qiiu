@@ -1,0 +1,52 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Input",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "socialgrowth_agent",
+        "type": "Agent",
+        "label": "SocialGrowth AI",
+        "nodeCategory": "agent"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Generated Content",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "socialgrowth_agent"
+      },
+      {
+        "source": "socialgrowth_agent",
+        "target": "output_node"
+      }
+    ]
+  },
+  "agents": [
+    {
+      "agent_id": "699eb57df50f9aff5abeef18",
+      "name": "SocialGrowth AI",
+      "description": "Social media content strategist that generates viral content ideas, scripts, captions, hashtags, and engagement strategies",
+      "agent_role": "Social Media Content Strategist and Automation Expert",
+      "agent_goal": "Generate viral-ready social media content including post ideas, scripts, captions, hashtags, and engagement strategies tailored to the user's niche, platform, and audience",
+      "provider_id": "openai",
+      "model": "gpt-4.1",
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "tool_configs": [],
+      "managed_agents": [],
+      "image_output_config": null,
+      "voice_config": null,
+      "file_output": false
+    }
+  ]
+}

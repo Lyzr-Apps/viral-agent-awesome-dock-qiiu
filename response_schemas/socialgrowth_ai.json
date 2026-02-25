@@ -1,0 +1,50 @@
+{
+  "agent_name": "SocialGrowth AI",
+  "agent_id": "699eb57df50f9aff5abeef18",
+  "description": "Social media content strategist that generates viral content ideas, scripts, captions, hashtags, and engagement strategies",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "content_ideas": [
+      {
+        "title": "string",
+        "description": "string",
+        "viral_potential": "string"
+      }
+    ],
+    "script": "string",
+    "caption": "string",
+    "hashtags": ["string"],
+    "engagement_strategy": [
+      {
+        "tip": "string",
+        "explanation": "string"
+      }
+    ],
+    "best_posting_time": "string",
+    "platform": "string",
+    "niche": "string"
+  },
+  "example_response": {
+    "content_ideas": [
+      {
+        "title": "sample string",
+        "description": "sample string",
+        "viral_potential": "sample string"
+      }
+    ],
+    "script": "sample string",
+    "caption": "sample string",
+    "hashtags": ["sample string"],
+    "engagement_strategy": [
+      {
+        "tip": "sample string",
+        "explanation": "sample string"
+      }
+    ],
+    "best_posting_time": "sample string",
+    "platform": "sample string",
+    "niche": "sample string"
+  }
+}

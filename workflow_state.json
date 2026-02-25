@@ -1,0 +1,11 @@
+{
+  "agents": {
+    "socialgrowth_ai": {
+      "agent_id": "699eb57df50f9aff5abeef18",
+      "name": "SocialGrowth AI",
+      "node_id": "socialgrowth_agent"
+    }
+  },
+  "status": "created",
+  "created_at": "2026-02-25"
+}
